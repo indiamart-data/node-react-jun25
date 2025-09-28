@@ -1,0 +1,12 @@
+{
+  "name": "understanding_modules",
+  "version": "1.0.0",
+  "description": "Demo to learn how to use es6 modules",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Manish",
+  "license": "ISC"
+}
